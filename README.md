@@ -5,7 +5,8 @@
 
 ## Запуск
 pip install -r requirements.txt
-python provider_bot.py   # токен в .env: BOT_TOKEN=...
+python provider_bot.py   
+# токен в .env: BOT_TOKEN=...
 
 ## Тесты
 python test_bot.py
